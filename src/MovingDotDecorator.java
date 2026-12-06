@@ -8,6 +8,9 @@ public class MovingDotDecorator extends MovingDot{
         this.md = md;
     }
 
+    public MovingDotDecorator() {
+    }
+
     @Override
     public Point getCenter() {
         return md.getCenter();
